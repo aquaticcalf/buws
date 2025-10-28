@@ -1,0 +1,2 @@
+https://raw.githubusercontent.com/oven-sh/bun/refs/heads/main/packages/bun-lambda/scripts/build-layer.ts
+https://raw.githubusercontent.com/oven-sh/bun/refs/heads/main/packages/bun-lambda/scripts/publish-layer.ts

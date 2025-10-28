@@ -1,0 +1,17 @@
+{
+    "name": "buws",
+    "module": "index.ts",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "fix": "biome format --write",
+        "postinstall": "bun run get-vendor.ts && bun fix"
+    },
+    "devDependencies": {
+        "@biomejs/biome": "^2.3.1",
+        "@types/bun": "latest"
+    },
+    "peerDependencies": {
+        "typescript": "^5"
+    }
+}
